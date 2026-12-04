@@ -1,7 +1,7 @@
 // Per-visit, consented Telegram invites and verified-membership Meta CAPI outbox.
 // No credentials in this file. Existing Cloudflare secrets and DB are reused.
 export const BASE = 'https://josevascencelos.pages.dev';
-const PIXEL = '2312048342907436';
+const PIXEL = '1932173521330710';
 const DAY = 86400;
 const timestamp = () => Math.floor(Date.now() / 1000);
 const response = (body, status = 200) => new Response(JSON.stringify(body), {
