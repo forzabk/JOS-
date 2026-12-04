@@ -205,7 +205,7 @@ function page(nonce) {
 <p>Önce @JoseTakip2026_bot sohbetinde <b>Başlat</b>’a bas. Takip edeceğin kanaldan bir gönderiyi bota <b>İlet</b>; gönderen kanal bilgisini gizleme. Ardından aşağıdaki düğmeye bas.</p>
 <button id="discover">Kanalı ve hesabımı bul</button>
 <div id="choices" hidden><label for="channel">Takip edilecek kanal</label><select id="channel"></select><label for="owner">Raporları görecek kendi hesabın</label><select id="owner"></select><button id="configure">Seçilen kanala takibi bağla</button></div>
-<button id="status">Durumu kontrol et</button><hr><h2>Meta — Kaydı Tamamlama</h2><small>Veri seti: 2312048342907436. Yalnızca yeni ve eşleşen gerçek katılımlar. Yönetici onayı devam eder. Test kodu tanımlıysa olaylar test olarak gönderilir.</small><button id="meta_enable">Meta katılım takibini aç</button><button id="meta_retry">Bekleyen Meta olaylarını tekrar gönder</button><button id="meta_disable">Yeni Meta katılım takibini kapat</button><pre id="result" role="status">Kurulum bekleniyor.</pre></main>
+<button id="status">Durumu kontrol et</button><hr><h2>Meta — Kaydı Tamamlama</h2><small>Veri seti: 1932173521330710. Yalnızca yeni ve eşleşen gerçek katılımlar. Yönetici onayı devam eder. Test kodu tanımlıysa olaylar test olarak gönderilir.</small><button id="meta_enable">Meta katılım takibini aç</button><button id="meta_retry">Bekleyen Meta olaylarını tekrar gönder</button><button id="meta_disable">Yeni Meta katılım takibini kapat</button><pre id="result" role="status">Kurulum bekleniyor.</pre></main>
 <script nonce="${nonce}">
 const $=id=>document.getElementById(id);
 async function call(action,body={}) {
